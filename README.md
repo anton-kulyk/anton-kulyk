@@ -4,7 +4,7 @@
 
 ### Researching where cybersecurity meets AI
 
-Most of what I work on lives at the intersection of security and AI — how models and agentic tooling change the attack surface, and how they can help actually defend things.
+Most of what I work on sits at the intersection of security and AI — how models and agentic tooling change the attack surface, and how they can help actually defend things.
 
 [![VulnWatch](https://img.shields.io/badge/VulnWatch-vulnwatch.tech-0b8f87?style=for-the-badge&logo=shield&logoColor=white)](https://vulnwatch.tech)
 [![Technical Wiki](https://img.shields.io/badge/Technical_Wiki-architecture-111827?style=for-the-badge&logo=github&logoColor=white)](https://anton-kulyk.github.io/vulnwatch-project/)
